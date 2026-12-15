@@ -34,7 +34,6 @@ TEAM_NAME_MAP = {
     "Oakland Athletics": "<@&773897507272261683>",
     "Philadelphia Phillies": "<@&622614284979011595>",
     "Pittsburgh Pirates": "<@&622615936234684416>",
-    "Cardinals": "<@&622613261841596426>",
     "St. Louis Cardinals": "<@&622613261841596426>",
     "San Diego Padres": "<@&622618093868548097>",
     "San Francisco Giants": "<@&622615034157203469>",
