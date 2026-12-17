@@ -20,3 +20,8 @@ The commish completed a trade.
 [Dustin Bass](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=E582777F-1D93-4E68-A095-B6F793B4DFB3>) to Baltimore Orioles
 Pick Year: 2042, Round: 2  to St. Louis Cardinals
 ---
+The commish completed a trade.
+[Joe Horatius](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=BC9D210C-3CED-4245-933B-D6497B9797A5>) to San Diego Padres
+Pick Year: 2043, Round: 1  to Minnesota Twins
+Pick Year: 2044, Round: 1  to Minnesota Twins
+---
