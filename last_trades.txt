@@ -25,3 +25,14 @@ The commish completed a trade.
 Pick Year: 2043, Round: 1  to Minnesota Twins
 Pick Year: 2044, Round: 1  to Minnesota Twins
 ---
+The commish completed a trade.
+[Antonio Smith](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=ABC6F73F-06BC-41A0-A191-A00A62C83EA1>) to Kansas City Royals
+[Jody Deng](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=E96CD9CD-2639-4613-B6AC-90942FE56A8B>) to Pittsburgh Pirates
+[Vernon Melendez](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=4CCB8E8A-E04B-4DCB-9454-DC988B521EB2>) to Pittsburgh Pirates
+Pick Year: 2043, Round: 2  to Pittsburgh Pirates
+---
+The commish completed a trade.
+[Nick Castellano](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=BDFBE4BB-0C5D-4399-90C1-28DA20BA29D3>) to Chicago White Sox
+[George Harris](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=3B82B977-2DE2-42A1-80FD-673D6FDD0694>) to Pittsburgh Pirates
+[Virgil Sheehan](<https://www.pennantchase.com/lgPlayerCard.aspx?lgid=691&id=2E52B1F1-FB2A-4861-BBC8-A3804A8F3AB0>) to Pittsburgh Pirates
+---
